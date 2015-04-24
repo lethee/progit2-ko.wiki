@@ -1,1 +1,7 @@
-Welcome to the progit2-ko wiki!
+Some Tools
+
+* open asc files in sublime
+ * find . | grep asc$ | xargs subl
+
+* find last colon
+ * find . | grep asc$ | xargs grep :$
