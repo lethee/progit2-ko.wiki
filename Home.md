@@ -4,4 +4,4 @@ Some Tools
  * find . | grep asc$ | xargs subl
 
 * find last colon
- * find . | grep asc$ | xargs grep :$ | grep [ㄱ-힣]
+ * find . | grep asc$ | xargs grep :$ | grep [가-힣]
